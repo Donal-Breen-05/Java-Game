@@ -58,24 +58,24 @@ public class Zombie extends Entity{
 
 
         //regular images
-        PlayerUp1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-up1.png")));
-        PlayerUp2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-up2.png")));
-        PlayerDown1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-down1.png")));
-        PlayerDown2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-down2.png")));
-        PlayerLeft1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-left1.png")));
-        PlayerLeft2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream( "/enemy/zombie/zom-left2.png")));
-        PlayerRight1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-right1.png")));
-        PlayerRight2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/zom-right2.png")));
+        PlayerUp1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-up1.png")));
+        PlayerUp2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-up2.png")));
+        PlayerDown1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-down1.png")));
+        PlayerDown2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-down2.png")));
+        PlayerLeft1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-left1.png")));
+        PlayerLeft2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream( "/enemy/Zombie/zom-left2.png")));
+        PlayerRight1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-right1.png")));
+        PlayerRight2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/zom-right2.png")));
 
         //hurt zombie
-        hurtPlayerUp1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-up1.png")));
-        hurtPlayerUp2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-up2.png")));
-        hurtPlayerDown1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-down1.png")));
-        hurtPlayerDown2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-down2.png")));
-        hurtPlayerLeft1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-left1.png")));
-        hurtPlayerLeft2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream( "/enemy/zombie/hurt-zom-left2.png")));
-        hurtPlayerRight1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-right1.png")));
-        hurtPlayerRight2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/zombie/hurt-zom-right2.png")));
+        hurtPlayerUp1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-up1.png")));
+        hurtPlayerUp2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-up2.png")));
+        hurtPlayerDown1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-down1.png")));
+        hurtPlayerDown2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-down2.png")));
+        hurtPlayerLeft1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-left1.png")));
+        hurtPlayerLeft2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream( "/enemy/Zombie/hurt-zom-left2.png")));
+        hurtPlayerRight1 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-right1.png")));
+        hurtPlayerRight2 = ImageIO.read(Objects.requireNonNull(getClass().getResourceAsStream("/enemy/Zombie/hurt-zom-right2.png")));
 
     }
 
